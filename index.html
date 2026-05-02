@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AURA — Women's Clothing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="nav" id="nav">
+    <div class="nav__logo">AURA</div>
+    <nav class="nav__links">
+      <a href="#collection">Collection</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button class="nav__cart" id="cartBtn" aria-label="Open cart">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/>
+        <path d="M16 10a4 4 0 01-8 0"/>
+      </svg>
+      <span class="nav__cart-count" id="cartCount">0</span>
+    </button>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__shape hero__shape--1"></div>
+      <div class="hero__shape hero__shape--2"></div>
+      <div class="hero__shape hero__shape--3"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__tagline">New Season — SS 2026</p>
+      <h1 class="hero__title">Dress the<br /><em>Woman You Are</em></h1>
+      <p class="hero__sub">Curated skirts &amp; tops for the woman who lives fully — work, play, everywhere in between.</p>
+      <a href="#collection" class="btn btn--primary">Shop the Collection</a>
+    </div>
+    <div class="hero__figure">
+      <div class="hero__mannequin">
+        <div class="mannequin__top"></div>
+        <div class="mannequin__skirt"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FILTER BAR -->
+  <section class="filter-bar" id="collection">
+    <div class="container">
+      <h2 class="section-title">The Collection</h2>
+      <p class="section-sub">3 designs · 3 colours · 4 sizes</p>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="top">Tops</button>
+        <button class="filter-btn" data-filter="skirt">Skirts</button>
+        <button class="filter-btn filter-btn--colour" data-filter="pink">
+          <span class="swatch" style="background:#f4a7b4"></span>Pink
+        </button>
+        <button class="filter-btn filter-btn--colour" data-filter="yellow">
+          <span class="swatch" style="background:#f7d87c"></span>Yellow
+        </button>
+        <button class="filter-btn filter-btn--colour" data-filter="blue">
+          <span class="swatch" style="background:#a3c4e8"></span>Blue
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products">
+    <div class="container">
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container about__inner">
+      <div class="about__text">
+        <p class="label">Our Story</p>
+        <h2 class="about__title">Made for real women,<br /><em>in real life.</em></h2>
+        <p>AURA was born from a simple idea — great clothes shouldn't be a compromise. Every piece in our collection is designed for the 21–35 woman who needs her wardrobe to move with her: from morning meetings to evening plans, from coffee runs to weekend getaways.</p>
+        <p>We design in three timeless silhouettes per category, and offer each in soft <strong>Pink</strong>, sunny <strong>Yellow</strong>, and calm <strong>Blue</strong> — colours that are flattering across all skin tones. Every piece comes in sizes <strong>S, M, L &amp; XL</strong> with a relaxed, comfortable fit.</p>
+      </div>
+      <div class="about__swatches">
+        <div class="swatch-card" style="--c:#f4a7b4;--ct:#c1627a">
+          <div class="swatch-card__block"></div>
+          <span>Blossom Pink</span>
+        </div>
+        <div class="swatch-card" style="--c:#f7d87c;--ct:#b09020">
+          <div class="swatch-card__block"></div>
+          <span>Sunlight Yellow</span>
+        </div>
+        <div class="swatch-card" style="--c:#a3c4e8;--ct:#3a6fa8">
+          <div class="swatch-card__block"></div>
+          <span>Sky Blue</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SIZE GUIDE -->
+  <section class="size-guide">
+    <div class="container">
+      <p class="label">Fit Guide</p>
+      <h2 class="section-title">Find Your Size</h2>
+      <div class="size-table-wrap">
+        <table class="size-table">
+          <thead>
+            <tr>
+              <th>Size</th>
+              <th>UK</th>
+              <th>EU</th>
+              <th>Bust (cm)</th>
+              <th>Waist (cm)</th>
+              <th>Hips (cm)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>S</strong></td><td>8–10</td><td>36–38</td><td>82–86</td><td>64–68</td><td>90–94</td></tr>
+            <tr><td><strong>M</strong></td><td>12–14</td><td>40–42</td><td>90–94</td><td>72–76</td><td>98–102</td></tr>
+            <tr><td><strong>L</strong></td><td>16–18</td><td>44–46</td><td>98–104</td><td>80–86</td><td>106–112</td></tr>
+            <tr><td><strong>XL</strong></td><td>20–22</td><td>48–50</td><td>108–116</td><td>90–98</td><td>116–124</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact__inner">
+      <div>
+        <p class="label">Get in Touch</p>
+        <h2 class="contact__title">We'd love<br />to hear from you.</h2>
+        <p>Questions about sizing, orders, or wholesale enquiries — our team usually replies within 24 hours.</p>
+        <p class="contact__email">hello@aura-studio.com</p>
+      </div>
+      <form class="contact__form" id="contactForm">
+        <input type="text" placeholder="Your name" required />
+        <input type="email" placeholder="Email address" required />
+        <textarea rows="4" placeholder="Your message…" required></textarea>
+        <button type="submit" class="btn btn--dark">Send Message</button>
+        <p class="form-success" id="formSuccess">Thanks! We'll be in touch soon.</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="footer__logo">AURA</span>
+        <p>Skirts &amp; Tops · SS 2026</p>
+      </div>
+      <div class="footer__links">
+        <a href="#collection">Collection</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+        <a href="#">Shipping &amp; Returns</a>
+        <a href="#">Privacy Policy</a>
+      </div>
+      <p class="footer__copy">© 2026 AURA. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- CART DRAWER -->
+  <aside class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h3>Your Bag</h3>
+      <button id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-drawer__body" id="cartBody">
+      <p class="cart-empty" id="cartEmpty">Your bag is empty.</p>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
+      <div class="cart-total">
+        <span>Total</span>
+        <span id="cartTotal">£0.00</span>
+      </div>
+      <button class="btn btn--dark btn--full">Checkout</button>
+    </div>
+  </aside>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
